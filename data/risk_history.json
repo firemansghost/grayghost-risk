@@ -3428,5 +3428,12 @@
     "risk": 0.47,
     "band": "yellow",
     "btc_price_usd": 47657.75
+  },
+  {
+    "date": "2026-12-13",
+    "as_of_utc": "2026-12-13T12:16:41Z",
+    "risk": 0.47,
+    "band": "yellow",
+    "btc_price_usd": 47653.75
   }
 ]
