@@ -1,0 +1,282 @@
+{
+  "as_of": "2026-12-25",
+  "as_of_utc": "2026-12-25T12:13:31Z",
+  "smooth_days": 21,
+  "risk": 0.47,
+  "band": "yellow",
+  "regime": "liquidity_on",
+  "btc_price_usd": 50332.56,
+  "etf_flow_usd": 655300000.0,
+  "etf_flow_sma7_usd": 106228571.43,
+  "stablecoin_delta_usd": 76692210.57,
+  "stablecoin_delta_sma7_usd": -80872046.16,
+  "drivers": {
+    "etf_flows": {
+      "score": 0.37,
+      "contribution": -0.03,
+      "raw_usd": 655300000.0,
+      "sma7_usd": 106228571.43,
+      "asof": "11 Jan 2024",
+      "trailing": [
+        {
+          "date": "11 Jan 2024",
+          "usd": 655300000.0
+        },
+        {
+          "date": "12 Jan 2024",
+          "usd": 203000000.0
+        },
+        {
+          "date": "15 Jan 2024",
+          "usd": 0.0
+        },
+        {
+          "date": "16 Jan 2024",
+          "usd": -52700000.0
+        },
+        {
+          "date": "17 Jan 2024",
+          "usd": 453800000.0
+        },
+        {
+          "date": "18 Jan 2024",
+          "usd": -126600000.0
+        },
+        {
+          "date": "19 Jan 2024",
+          "usd": 43600000.0
+        },
+        {
+          "date": "22 Jan 2024",
+          "usd": -87400000.0
+        },
+        {
+          "date": "23 Jan 2024",
+          "usd": -106100000.0
+        },
+        {
+          "date": "24 Jan 2024",
+          "usd": -158300000.0
+        },
+        {
+          "date": "25 Jan 2024",
+          "usd": -79800000.0
+        },
+        {
+          "date": "26 Jan 2024",
+          "usd": 14800000.0
+        },
+        {
+          "date": "29 Jan 2024",
+          "usd": 255100000.0
+        },
+        {
+          "date": "30 Jan 2024",
+          "usd": 247300000.0
+        },
+        {
+          "date": "31 Jan 2024",
+          "usd": 197600000.0
+        },
+        {
+          "date": "01 Feb 2024",
+          "usd": 38500000.0
+        },
+        {
+          "date": "02 Feb 2024",
+          "usd": 80000000.0
+        },
+        {
+          "date": "05 Feb 2024",
+          "usd": 68100000.0
+        },
+        {
+          "date": "06 Feb 2024",
+          "usd": 33600000.0
+        },
+        {
+          "date": "07 Feb 2024",
+          "usd": 146000000.0
+        },
+        {
+          "date": "08 Feb 2024",
+          "usd": 405000000.0
+        }
+      ],
+      "source": "Farside Bitcoin ETF Flow \u2013 All Data",
+      "asof_utc": "2024-01-11T00:00:00Z",
+      "health": {
+        "status": "stale",
+        "age_hours": 25908.2
+      }
+    },
+    "net_liquidity": {
+      "score": 0.49,
+      "contribution": -0.0,
+      "level_usd": 5899153000000.0,
+      "delta1d_usd": 0.0,
+      "sma7_delta_usd": 5932571428.57,
+      "trailing": [
+        {
+          "date": "25 Dec 2026",
+          "usd": 0.0
+        },
+        {
+          "date": "24 Dec 2026",
+          "usd": 565000000.0
+        },
+        {
+          "date": "23 Dec 2026",
+          "usd": -1153000000.0
+        },
+        {
+          "date": "22 Dec 2026",
+          "usd": 34000000.0
+        },
+        {
+          "date": "21 Dec 2026",
+          "usd": 172000000.0
+        },
+        {
+          "date": "20 Dec 2026",
+          "usd": 0.0
+        },
+        {
+          "date": "19 Dec 2026",
+          "usd": 0.0
+        }
+      ],
+      "asof": "25 Dec 2026",
+      "asof_utc": "2026-12-25T00:00:00Z",
+      "source": "FRED WALCL \u2212 WTREGEN \u2212 RRPONTSYD (USD)",
+      "health": {
+        "status": "ok",
+        "age_hours": 12.2
+      }
+    },
+    "stablecoins": {
+      "score": 0.52,
+      "contribution": 0.0,
+      "raw_delta_usd": 76692210.57,
+      "sma7_delta_usd": -80872046.16,
+      "trailing": [
+        {
+          "date": "25 Dec 2026",
+          "usd": 76692210.57
+        },
+        {
+          "date": "25 Dec 2026",
+          "usd": 774519019.82
+        },
+        {
+          "date": "24 Dec 2026",
+          "usd": -314816933.17
+        },
+        {
+          "date": "23 Dec 2026",
+          "usd": -500683855.03
+        },
+        {
+          "date": "22 Dec 2026",
+          "usd": -289102712.87
+        },
+        {
+          "date": "21 Dec 2026",
+          "usd": 8537626.03
+        },
+        {
+          "date": "20 Dec 2026",
+          "usd": 177776992.74
+        },
+        {
+          "date": "19 Dec 2026",
+          "usd": -1494517457.2
+        },
+        {
+          "date": "18 Dec 2026",
+          "usd": 49493463.59
+        },
+        {
+          "date": "17 Dec 2026",
+          "usd": -4093813.56
+        },
+        {
+          "date": "16 Dec 2026",
+          "usd": -709599474.85
+        },
+        {
+          "date": "15 Dec 2026",
+          "usd": -99532689.57
+        },
+        {
+          "date": "14 Dec 2026",
+          "usd": -87884189.67
+        },
+        {
+          "date": "13 Dec 2026",
+          "usd": 316274755.92
+        },
+        {
+          "date": "12 Dec 2026",
+          "usd": -128988720.98
+        },
+        {
+          "date": "11 Dec 2026",
+          "usd": -399180677.27
+        },
+        {
+          "date": "10 Dec 2026",
+          "usd": 751073822.47
+        },
+        {
+          "date": "09 Dec 2026",
+          "usd": -75102497.53
+        },
+        {
+          "date": "08 Dec 2026",
+          "usd": -285609955.26
+        },
+        {
+          "date": "07 Dec 2026",
+          "usd": 99295214.33
+        },
+        {
+          "date": "06 Dec 2026",
+          "usd": 437136902.19
+        }
+      ],
+      "source": "CoinGecko USDT + USDC market_caps (daily)",
+      "asof": "25 Dec 2026",
+      "asof_utc": "2026-12-25T00:00:00Z",
+      "health": {
+        "status": "ok",
+        "age_hours": 12.2
+      }
+    },
+    "term_structure": {
+      "score": 0.44,
+      "contribution": -0.01,
+      "funding_ann_pct": 4.21,
+      "funding_8h_pct": 0.0038,
+      "perp_premium_now_pct": 0.012,
+      "perp_premium_7d_pct": 0.012,
+      "source": "Binance/OKX/BitMEX/Bybit/Deribit/Proxy",
+      "asof_utc": "2026-12-25T12:13:31Z",
+      "health": {
+        "status": "ok",
+        "age_hours": 0.0
+      }
+    },
+    "onchain": {
+      "score": 0.4,
+      "contribution": -0.06,
+      "trailing": [],
+      "source": "blockchain.com charts (fallback)",
+      "asof_utc": "2026-12-25T12:13:31Z",
+      "health": {
+        "status": "ok",
+        "age_hours": 0.0
+      }
+    }
+  }
+}
