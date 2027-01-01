@@ -3561,5 +3561,12 @@
     "risk": 0.47,
     "band": "yellow",
     "btc_price_usd": 50959.39
+  },
+  {
+    "date": "2027-01-01",
+    "as_of_utc": "2027-01-01T12:13:54Z",
+    "risk": 0.47,
+    "band": "yellow",
+    "btc_price_usd": 49429.52
   }
 ]
